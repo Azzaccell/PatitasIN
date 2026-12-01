@@ -1,0 +1,16 @@
+{
+  "name": "PatitasIN",
+  "short_name": "PatitasIN",
+  "description": "Mascotas perdidas, vistas y encontradas en Santa Cruz de la Sierra.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf6ea",
+  "theme_color": "#c8653f",
+  "icons": [
+    { "src": "assets/icono.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "marca/icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
