@@ -14,6 +14,7 @@
   h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; line-height: 1.25; }
   h1 { font-size: 32px; margin: 0 0 4px; }
   h2 { font-size: 22px; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; font-size: 18px; line-height: 1.3; margin: 20px 0 4px; }
   .meta { color: var(--muted); font-size: 14px; margin: 0; }
   li { margin: 6px 0; }
   a { color: var(--accent); }
@@ -24,7 +25,7 @@
 <main>
   <img class="logo" src="marca/logo.webp" alt="PatitasIN" width="180" height="168">
   <h1>PatitasIN: reglas y privacidad</h1>
-  <p class="meta">App de mascotas perdidas, vistas y encontradas en Santa Cruz de la Sierra y sus pueblos. Última actualización: 1 de diciembre de 2026.</p>
+  <p class="meta">App de mascotas perdidas, vistas y encontradas en Santa Cruz de la Sierra y sus pueblos. Última actualización: 12 de diciembre de 2026.</p>
 
   <h2>Para qué es PatitasIN</h2>
   <p><b>PatitasIN no es para publicar productos ni servicios de terceros. Es solo para ayudar a los animalitos: que los encuentren, que los rescaten y que se pongan en contacto con refugios que puedan darles ayuda.</b></p>
@@ -67,6 +68,12 @@
     <li><b>En tu teléfono:</b> tus guardados, tu foto de perfil y tu sesión.</li>
   </ul>
   <p>Los datos se guardan en Supabase. Las notificaciones se envían a través de Firebase Cloud Messaging, de Google. No los vendemos ni usamos publicidad que te siga. Las letras de la app (Google Fonts) y el mapa (OpenFreeMap; si no carga, OpenStreetMap o Esri) se cargan desde esos servicios, que ven tu dirección IP y, en el caso del mapa, la zona que estás mirando, como cualquier página web.</p>
+  <h3>En iPhone</h3>
+  <ul>
+    <li><b>Permisos:</b> la app pide la cámara y las fotos solo para la foto de un aviso o una publicación, el permiso de agregar a Fotos solo para guardar la tarjeta de un aviso, y la ubicación solo mientras la usas, para el botón «Tu ubicación» del mapa y para marcar un lugar en un aviso. Puedes quitarlos cuando quieras en <b>Ajustes → PatitasIN</b>.</li>
+    <li><b>Notificaciones:</b> se envían por el servicio de notificaciones de Apple a través de Firebase Cloud Messaging, de Google, con el mismo identificador del teléfono que se describe arriba. Se apagan en Mi cuenta o en <b>Ajustes → PatitasIN → Notificaciones</b>.</li>
+    <li><b>Sin rastreo:</b> la app no usa el identificador de publicidad de Apple, no rastrea lo que haces en otras apps y no tiene analítica.</li>
+  </ul>
 
   <h2>Cómo borrar tu cuenta y tus datos</h2>
   <ol>
